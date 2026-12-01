@@ -27,6 +27,7 @@ fn spiral(p: Point, d: Point, i: Int, n: Int) -> List(Path) {
         Path(Line(p, q), i * 3, i * 3 + 3, 3),
         ..spiral(q, Point(0 - d.y, d.x), i + 1, n)
       ]
+      // added a comment
     }
   }
 }
